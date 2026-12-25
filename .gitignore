@@ -1,71 +1,27 @@
-# ─────────────────────────────
-# Node / Express (Server/)
-# ─────────────────────────────
-node_modules/
+﻿node_modules/
+Client/node_modules/
+Client/dist/
 Server/node_modules/
 Server/uploads/
-
-# ─────────────────────────────
-# Python / RAG (RAG/)
-# ─────────────────────────────
 __pycache__/
 *.py[cod]
 *.pyo
 RAG/venv/
+RAG/.venv/
 RAG/Lib/
 RAG/Include/
 RAG/Scripts/
 RAG/pyvenv.cfg
-RAG/data/uploads/
-RAG/data/processed/
+.pytest_cache/
+RAG/data/
 *.faiss
-
-# ─────────────────────────────
-# Environment Variables
-# ─────────────────────────────
 .env
-*.env
-.env.local
-.env.production
-
-# ─────────────────────────────
-# Frontend (when you build it)
-# ─────────────────────────────
-Frontend/node_modules/
-Frontend/.next/
-Frontend/dist/
-Frontend/build/
-Frontend/.env.local
-
-# ─────────────────────────────
-# Logs
-# ─────────────────────────────
+.env.*
+!.env.example
 *.log
 logs/
-
-# ─────────────────────────────
-# OS
-# ─────────────────────────────
 .DS_Store
 Thumbs.db
-
-# ─────────────────────────────
-# IDE
-# ─────────────────────────────
 .vscode/
 .idea/
-
-# ─────────────────────────────
-# Testing
-# ─────────────────────────────
-.pytest_cache/
-coverage/RAG/Lib/
-RAG/Scripts/
-RAG/Include/
-RAG/venv/
-RAG/data/
-RAG/.env
-**/node_modules/
-**/__pycache__/
-**/*.pyc
-.env
+coverage/
